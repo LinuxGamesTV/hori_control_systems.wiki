@@ -22,7 +22,7 @@ For openSUSE Tumbleweed you get the latest kernel in the openSUSE Tumbleweed rep
 If none of the above work, please do open up an issue.
 
 #### Manual installation
-+ Unplug wheel from computer
++ Unplug wheel and shifter from computer
 + Run
   ```shell
   git clone https://github.com/LinuxGamesTV/hori_control_systems.git
@@ -30,5 +30,5 @@ If none of the above work, please do open up an issue.
   make
   sudo make install
   ```
-+ Plug wheel back in
++ Plug wheel and shifter back in
 + Reboot *(Optional, yet Recommended)*
