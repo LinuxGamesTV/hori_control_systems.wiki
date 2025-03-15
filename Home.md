@@ -5,7 +5,7 @@ Welcome to the hori_control_systems wiki!
 You can either install this kernel module by manually building from source.
 
 An openSUSE Tumbleweed package is also available:
-[openSUSE Tumbleweed repositorie](https://download.opensuse.org/repositories/home:/BdMdesigN:/Input/openSUSE_Tumbleweed/)
+[openSUSE Tumbleweed repositorie](https://download.opensuse.org/repositories/home:/BdMdesigN:/kernel/openSUSE_Tumbleweed/)
 
 ### Dependencies
 
