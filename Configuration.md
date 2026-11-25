@@ -1,5 +1,5 @@
 To use the axis switch in Steam, create a file `hori-switch.sh` and copy this code 
-``#!/bin/bash`
+`#!/bin/bash`
 `for f in /sys/bus/hid/drivers/hid-hori-control-systems/*0F0D:017A*/swap; do`
     `[ -w "$f" ] && echo on > "$f"`
 `done`
